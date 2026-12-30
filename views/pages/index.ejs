@@ -186,20 +186,27 @@
     <div class="row g-4" data-reveal>
       <% homeCoreServices.forEach(function(service) { %>
         <div class="col-md-6 col-lg-4">
-          <article class="clinic-card">
-            <div>
-              <div class="clinic-icon-tile <%= service.tone %>">
-                <i class="bi <%= service.icon %>" aria-hidden="true"></i>
+          <article class="clinic-card treatment-card">
+            <% if (service.image) { %>
+              <img
+                src="/assets/images/<%= encodeURIComponent(service.image) %>"
+                alt="<%= service.title %>"
+                class="treatment-card-image"
+                loading="lazy"
+              />
+            <% } %>
+            <div class="treatment-card-body">
+              <div>
+                <p class="small mb-1 text-subtle-clinic"><%= service.kicker %></p>
+                <h3 class="h5 fw-semibold mb-2"><%= service.title %></h3>
+                <p class="mb-4 clinic-card-copy"><%= service.summary %></p>
               </div>
-              <p class="small mb-1 text-subtle-clinic"><%= service.kicker %></p>
-              <h3 class="h5 fw-semibold mb-2"><%= service.title %></h3>
-              <p class="mb-4 clinic-card-copy"><%= service.summary %></p>
-            </div>
 
-            <a href="/treatments#<%= service.id %>" class="fw-semibold small text-plum">
-              Learn More
-              <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
-            </a>
+              <a href="/treatments#<%= service.id %>" class="fw-semibold small text-plum mt-auto">
+                Learn More
+                <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </div>
           </article>
         </div>
       <% }); %>

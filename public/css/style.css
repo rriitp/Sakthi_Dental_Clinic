@@ -975,7 +975,7 @@ a {
 
 
 
-#treatmentsGrid .treatment-card {
+.treatment-card {
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -984,7 +984,7 @@ a {
   border-radius: 16px;
 }
 
-#treatmentsGrid .treatment-card-image {
+.treatment-card-image {
   display: block;
   width: 100%;
   height: auto;
@@ -993,7 +993,7 @@ a {
   object-position: center;
 }
 
-#treatmentsGrid .treatment-card-body {
+.treatment-card-body {
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -1010,7 +1010,7 @@ a {
 }
 
 @media (max-width: 575.98px) {
-  #treatmentsGrid .treatment-card-body {
+  .treatment-card-body {
     padding: 20px;
   }
 }

@@ -43,6 +43,7 @@ const homeCoreServices = [
     id: "tooth-extraction",
     icon: "bi-bandaid",
     tone: "rose",
+    image: "teeth-extraction.png",
     kicker: "Gentle Surgical Care",
     title: "Tooth Extraction",
     summary:
@@ -52,6 +53,7 @@ const homeCoreServices = [
     id: "artificial-complete-denture",
     icon: "bi-emoji-smile",
     tone: "blue",
+    image: "artificial-complete-denture.png",
     kicker: "Restorative Dentistry",
     title: "Artificial Complete Denture",
     summary:
@@ -61,6 +63,7 @@ const homeCoreServices = [
     id: "tooth-filling",
     icon: "bi-check2-square",
     tone: "",
+    image: "tooth-filling.jpg",
     kicker: "General Dentistry",
     title: "Tooth Filling",
     summary:
@@ -70,6 +73,7 @@ const homeCoreServices = [
     id: "teeth-cleaning-scaling",
     icon: "bi-droplet",
     tone: "blue",
+    image: "teeth-cleaning.png",
     kicker: "Preventive & Gum Care",
     title: "Teeth Cleaning & Scaling",
     summary:
@@ -79,6 +83,7 @@ const homeCoreServices = [
     id: "teeth-whitening",
     icon: "bi-stars",
     tone: "rose",
+    image: "bleaching.png",
     kicker: "Cosmetic Dentistry",
     title: "Teeth Whitening",
     summary:
@@ -88,6 +93,7 @@ const homeCoreServices = [
     id: "orthodontic-braces",
     icon: "bi-sliders",
     tone: "",
+    image: "orthodonic-treatment.png",
     kicker: "Alignment & Bite Care",
     title: "Orthodontic Treatment",
     summary:
