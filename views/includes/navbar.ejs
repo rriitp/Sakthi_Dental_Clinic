@@ -1,0 +1,113 @@
+<!-- Sticky Navigation Bar -->
+<header class="clinic-header">
+  <div class="clinic-container">
+    <div class="clinic-navbar">
+      <a href="/" class="clinic-brand">
+        <img
+          src="/assets/icons/SDC Logo.png"
+          alt="Sakthi Dental Clinic"
+          class="clinic-brand-logo"
+          referrerpolicy="no-referrer"
+          style="width:auto; height:56px; mix-blend-mode:multiply"
+        />
+      </a>
+
+      <nav aria-label="Primary navigation" class="d-none d-lg-block">
+        <ul class="clinic-nav-links">
+          <li>
+            <a
+              href="/"
+              class="clinic-nav-link <%= activePage === 'home' ? 'active' : '' %>"
+              <% if (activePage === 'home') { %>aria-current="page"<% } %>
+            >Home</a>
+          </li>
+          <li>
+            <a
+              href="/about"
+              class="clinic-nav-link <%= activePage === 'about' ? 'active' : '' %>"
+              <% if (activePage === 'about') { %>aria-current="page"<% } %>
+            >About Us</a>
+          </li>
+          <li>
+            <a
+              href="/treatments"
+              class="clinic-nav-link <%= activePage === 'treatments' ? 'active' : '' %>"
+              <% if (activePage === 'treatments') { %>aria-current="page"<% } %>
+            >Treatments</a>
+          </li>
+          <li>
+            <a
+              href="/faq"
+              class="clinic-nav-link <%= activePage === 'faq' ? 'active' : '' %>"
+              <% if (activePage === 'faq') { %>aria-current="page"<% } %>
+            >FAQs</a>
+          </li>
+          <li>
+            <a
+              href="/contact"
+              class="clinic-nav-link <%= activePage === 'contact' ? 'active' : '' %>"
+              <% if (activePage === 'contact') { %>aria-current="page"<% } %>
+            >Contact Us</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="d-flex align-items-center gap-2 flex-shrink-0">
+        <button
+          type="button"
+          class="btn-clinic-primary d-none d-sm-inline-flex"
+          data-appointment-trigger
+        >
+          Fix an Appointment
+        </button>
+        <button
+          type="button"
+          class="navbar-toggler-custom d-lg-none"
+          data-bs-toggle="collapse"
+          data-bs-target="#mobileNavDrawer"
+          aria-controls="mobileNavDrawer"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <i class="bi bi-list fs-4" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Collapse -->
+    <div class="collapse d-lg-none border-hairline-top py-3" id="mobileNavDrawer">
+      <nav aria-label="Mobile navigation" class="d-flex flex-column gap-1">
+        <a
+          href="/"
+          class="clinic-nav-link <%= activePage === 'home' ? 'active' : '' %> py-2 px-2"
+          <% if (activePage === 'home') { %>aria-current="page"<% } %>
+        >Home</a>
+        <a
+          href="/about"
+          class="clinic-nav-link <%= activePage === 'about' ? 'active' : '' %> py-2 px-2"
+          <% if (activePage === 'about') { %>aria-current="page"<% } %>
+        >About Us</a>
+        <a
+          href="/treatments"
+          class="clinic-nav-link <%= activePage === 'treatments' ? 'active' : '' %> py-2 px-2"
+          <% if (activePage === 'treatments') { %>aria-current="page"<% } %>
+        >Treatments</a>
+        <a
+          href="/faq"
+          class="clinic-nav-link <%= activePage === 'faq' ? 'active' : '' %> py-2 px-2"
+          <% if (activePage === 'faq') { %>aria-current="page"<% } %>
+        >FAQs</a>
+        <a
+          href="/contact"
+          class="clinic-nav-link <%= activePage === 'contact' ? 'active' : '' %> py-2 px-2"
+          <% if (activePage === 'contact') { %>aria-current="page"<% } %>
+        >Contact Us</a>
+        <div class="pt-3 mt-2 border-hairline-top">
+          <button type="button" class="btn-clinic-primary w-100" data-appointment-trigger>
+            Fix an Appointment
+          </button>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header>

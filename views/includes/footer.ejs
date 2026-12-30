@@ -1,0 +1,88 @@
+<!-- Footer -->
+<footer class="clinic-footer">
+  <div class="clinic-container">
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-4">
+        <a href="/" class="clinic-brand">
+        <img
+          src="/assets/icons/SDC Logo.png"
+          alt="Sakthi Dental Clinic"
+          class="clinic-brand-logo"
+          referrerpolicy="no-referrer"
+          style="width:auto; height:56px; mix-blend-mode:multiply"
+        />
+      </a>
+         
+        <p class="small mb-4 footer-summary">
+          Specialized dental care for women, children, and families in Hosur—combining modern dentistry with genuine warmth and trust since 2004.
+        </p>
+        <div class="d-flex align-items-center gap-2">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram">
+            <i class="bi bi-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Facebook">
+            <i class="bi bi-facebook" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="YouTube">
+            <i class="bi bi-youtube" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-2">
+        <h2 class="footer-heading">Quick Links</h2>
+        <ul class="list-unstyled mb-0">
+          <li><a href="/" class="footer-link">Home</a></li>
+          <li><a href="/about" class="footer-link">About Us</a></li>
+          <li><a href="/treatments" class="footer-link">Treatments</a></li>
+          <li><a href="/faq" class="footer-link">FAQs</a></li>
+          <li><a href="/contact" class="footer-link">Contact Us</a></li>
+          <li><a href="/privacy" class="footer-link">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <h2 class="footer-heading">Key Treatments</h2>
+        <ul class="list-unstyled mb-0">
+          <li><a href="/treatments#teeth-cleaning-scaling" class="footer-link">Teeth Cleaning &amp; Scaling</a></li>
+          <li><a href="/treatments#tooth-filling" class="footer-link">Tooth Filling</a></li>
+          <li><a href="/treatments#tooth-extraction" class="footer-link">Tooth Extraction</a></li>
+          <li><a href="/treatments#dental-implants" class="footer-link">Dental Implants</a></li>
+          <li><a href="/treatments#orthodontic-braces" class="footer-link">Orthodontic Braces</a></li>
+          <li><a href="/treatments#clear-aligners" class="footer-link">Clear Aligners</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4 col-lg-3">
+        <h2 class="footer-heading">Contact Information</h2>
+        <ul class="list-unstyled small mb-0 d-flex flex-column gap-2 text-muted-clinic">
+          <li class="d-flex align-items-start gap-2">
+            <i class="bi bi-geo-alt mt-1 text-plum" aria-hidden="true"></i>
+            <span><%= clinicInfo.address %></span>
+          </li>
+          <li class="d-flex align-items-center gap-2">
+            <i class="bi bi-envelope text-plum" aria-hidden="true"></i>
+            <a href="mailto:<%= clinicInfo.email %>" class="footer-link py-0"><%= clinicInfo.email %></a>
+          </li>
+          <li class="d-flex align-items-start gap-2 tabular-nums">
+            <i class="bi bi-telephone mt-1 text-plum" aria-hidden="true"></i>
+            <span>
+              <% clinicInfo.phones.forEach(function(phone, idx) { %>
+                <a href="tel:<%= phone.replace(/\s+/g, '') %>" class="footer-link py-0"><%= phone %></a><% if (idx === 0) { %><br /><% } %>
+              <% }); %>
+            </span>
+          </li>
+          <li class="d-flex align-items-center gap-2 tabular-nums">
+            <i class="bi bi-clock text-plum" aria-hidden="true"></i>
+            <span><%= clinicInfo.hours %></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-5 pt-4 border-hairline-top d-flex flex-column flex-sm-row justify-content-between align-items-start align-items-sm-center gap-2 small text-subtle-clinic">
+      <p class="mb-0">&copy; 2026 Sakthi Dental Clinic, Hosur. All rights reserved.</p>
+      <a href="/privacy" class="footer-link py-0">Privacy Policy</a>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,211 @@
+<% layout("layouts/boilerplate") %>
+
+<%
+  const treatmentImages = {
+    "Teeth Cleaning & Scaling": "teeth-cleaning.png",
+    "Tooth Filling": "tooth-filling.jpg",
+    "Tooth Extraction": "teeth-extraction.png",
+    "Artificial Complete Denture": "artificial-complete-denture.png",
+    "Dental Implants": "impants.png",
+    "Laser Dentistry": "laser-surgery.png",
+    "Root Canal Therapy": "root-canal- treatment.png",
+    "Wisdom Tooth Extraction": "wisdom-teeth removal.png",
+    "Fixed Partial Denture (Bridge)": "fixed-partial- denture.png",
+    "Teeth Whitening (Bleaching)": "bleaching.png",
+    "Veneers": "veneer-treatment.jpg",
+    "Pediatric Dentistry": "pediatric-dentistry.png",
+    "Flap Surgery": "flap-surgery.png",
+    "Orthodontic Braces": "orthodonic-treatment.png",
+    "Clear Aligners": "aligner.png"
+  };
+%>
+
+<!-- Page Header -->
+<section class="page-header-band">
+  <div class="clinic-container">
+    <div class="row g-5 align-items-stretch">
+      <div class="col-lg-7 d-flex flex-column justify-content-center">
+        <p class="section-kicker">Comprehensive Dental Care · Hosur</p>
+
+        <h1 class="section-title page-hero-title mb-3">
+          Our Specialized Dental Treatments
+        </h1>
+
+        <p class="section-subtitle mb-4">
+          Explore all 15 dental procedures offered at Sakthi Dental Clinic—from
+          routine laser gum cleaning and painless tooth extractions to implants,
+          veneers, pediatric dentistry, and clear aligners.
+        </p>
+
+        <div>
+          <button
+            type="button"
+            class="btn-clinic-primary"
+            data-appointment-trigger
+          >
+            Fix an Appointment
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="hero-media-frame hero-media-frame-compact">
+          <img
+            src="/assets/images/treatment-orthodontics.jpg"
+            alt="Transparent clear dental aligners and orthodontic instruments"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Search, Category Filters & Treatment Catalog -->
+<section class="section-py">
+  <div class="clinic-container">
+
+    <div class="row g-3 align-items-center justify-content-between pb-4 mb-4 border-hairline-bottom">
+      <div class="col-lg-8">
+        <div
+          class="filter-bar"
+          role="tablist"
+          aria-label="Filter treatments by category"
+        >
+          <% categories.forEach(function(cat, idx) { %>
+            <button
+              type="button"
+              class="filter-tab-btn <%= idx === 0 ? 'active' : '' %>"
+              role="tab"
+              aria-selected="<%= idx === 0 ? 'true' : 'false' %>"
+              data-filter-category="<%= cat %>"
+            >
+              <%= cat %>
+            </button>
+          <% }); %>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="position-relative">
+          <i
+            class="bi bi-search position-absolute top-50 translate-middle-y ms-3 clinic-search-icon"
+            aria-hidden="true"
+          ></i>
+
+          <input
+            type="search"
+            id="treatmentSearch"
+            class="clinic-input ps-5"
+            placeholder="Search treatments (e.g. implants, laser)..."
+            aria-label="Search dental treatments"
+          />
+        </div>
+      </div>
+    </div>
+
+    <p id="treatmentCount" class="small mb-4 tabular-nums text-muted-clinic">
+      Showing <%= treatments.length %> of <%= treatments.length %> treatments
+    </p>
+
+    <!-- Empty State -->
+    <div id="treatmentsEmpty" class="d-none text-center p-5 surface-card">
+      <p class="font-display fs-4 fw-semibold mb-2">
+        No matching treatments found
+      </p>
+
+      <p class="small mb-4 text-muted-clinic">
+        Try clearing your search term or selecting All categories.
+      </p>
+
+      <button
+        type="button"
+        id="resetTreatmentFilters"
+        class="btn-clinic-outline"
+      >
+        Show All <%= treatments.length %> Treatments
+      </button>
+    </div>
+
+    <!-- Treatment Cards -->
+    <div id="treatmentsGrid" class="row g-4">
+      <% treatments.forEach(function(item) { %>
+        <div
+          class="col-12 col-md-6 col-lg-4"
+          id="<%= item.id %>"
+          data-treatment-card
+          data-category="<%= item.category %>"
+          data-title="<%= item.title %>"
+        >
+          <article class="clinic-card treatment-card">
+
+            <!-- Treatment Image: match by title -->
+            <% if (treatmentImages[item.title]) { %>
+              <img
+                src="/assets/images/<%= encodeURIComponent(treatmentImages[item.title]) %>"
+                alt="<%= item.title %>"
+                class="treatment-card-image"
+                loading="lazy"
+              />
+            <% } %>
+
+            <!-- Card Content -->
+            <div class="treatment-card-body">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="treatment-category">
+                  <%= item.category %>
+                </span>
+
+                <span class="small tabular-nums text-subtle-clinic">
+                  <%= item.number %>
+                </span>
+              </div>
+
+              <h2 class="h4 fw-semibold mb-3">
+                <%= item.title %>
+              </h2>
+
+              <p class="mb-3 clinic-card-copy">
+                <%= item.summary %>
+              </p>
+
+              <% if (item.extraDescription) { %>
+                <div
+                  id="extra-<%= item.number %>"
+                  class="treatment-extra mb-3"
+                >
+                  <p class="mb-0 clinic-card-copy">
+                    <%= item.extraDescription %>
+                  </p>
+                </div>
+              <% } %>
+
+              <div class="clinic-card-footer d-flex flex-wrap align-items-center <%= item.extraDescription ? 'justify-content-between' : 'justify-content-end' %> gap-2">
+                <% if (item.extraDescription) { %>
+                  <button
+                    type="button"
+                    class="btn-read-more"
+                    data-toggle-details="extra-<%= item.number %>"
+                    aria-expanded="false"
+                  >
+                    Read More
+                    <i class="bi bi-chevron-down ms-1" aria-hidden="true"></i>
+                  </button>
+                <% } %>
+
+                <button
+                  type="button"
+                  class="btn-clinic-secondary py-2 px-3 small"
+                  data-appointment-trigger
+                  data-treatment="<%= item.title %>"
+                >
+                  Book Consultation
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>

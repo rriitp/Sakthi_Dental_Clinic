@@ -1,0 +1,74 @@
+<!-- Appointment Modal -->
+<div class="modal fade" id="appointmentModal" tabindex="-1" aria-labelledby="appointmentModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content clinic-modal-content shadow-lg">
+      <div class="modal-header clinic-modal-header">
+        <div>
+          <h2 class="modal-title font-display fs-4 fw-semibold mb-1" id="appointmentModalLabel">Fix an Appointment</h2>
+          <p class="mb-0 small text-muted-clinic">Sakthi Dental Clinic · Hosur (Sunday to Saturday, 9 AM – 7 PM)</p>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-4">
+        <form id="appointmentModalForm" novalidate>
+          <div class="mb-3">
+            <label for="apptName" class="form-label fw-semibold small">Patient Name <span class="text-danger">*</span></label>
+            <input type="text" id="apptName" class="clinic-input" placeholder="Enter patient's full name" required />
+            <div class="invalid-feedback">Please enter the patient's name.</div>
+          </div>
+          <div class="row g-3 mb-3">
+            <div class="col-sm-6">
+              <label for="apptPhone" class="form-label fw-semibold small">Phone Number <span class="text-danger">*</span></label>
+              <input type="tel" id="apptPhone" class="clinic-input tabular-nums" placeholder="+91 98XXX XXXXX" required />
+              <div class="invalid-feedback">Please enter a valid phone number.</div>
+            </div>
+            <div class="col-sm-6">
+              <label for="apptDate" class="form-label fw-semibold small">Preferred Date</label>
+              <input type="date" id="apptDate" class="clinic-input tabular-nums" />
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="apptTreatment" class="form-label fw-semibold small">Treatment / Consultation Type</label>
+            <select id="apptTreatment" class="clinic-input">
+              <option value="General Dental Consultation">General Dental Consultation</option>
+              <option value="Teeth Cleaning & Scaling">Teeth Cleaning &amp; Scaling</option>
+              <option value="Tooth Filling">Tooth Filling</option>
+              <option value="Tooth Extraction">Tooth Extraction</option>
+              <option value="Artificial Complete Denture">Artificial Complete Denture</option>
+              <option value="Dental Implants">Dental Implants</option>
+              <option value="Laser Dentistry">Laser Dentistry</option>
+              <option value="Root Canal Therapy">Root Canal Therapy</option>
+              <option value="Wisdom Tooth Extraction">Wisdom Tooth Extraction</option>
+              <option value="Fixed Partial Denture (Bridge)">Fixed Partial Denture (Bridge)</option>
+              <option value="Teeth Whitening (Bleaching)">Teeth Whitening (Bleaching)</option>
+              <option value="Veneers">Veneers</option>
+              <option value="Pediatric Dentistry">Pediatric Dentistry</option>
+              <option value="Flap Surgery">Flap Surgery</option>
+              <option value="Orthodontic Braces">Orthodontic Braces</option>
+              <option value="Clear Aligners">Clear Aligners</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="apptNotes" class="form-label fw-semibold small">Additional Notes (Optional)</label>
+            <textarea id="apptNotes" rows="2" class="clinic-input" placeholder="Share any discomfort, child's age, or preferred time slot..."></textarea>
+          </div>
+          <div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3 pt-2">
+            <span class="small text-muted-clinic">Or call <a href="tel:+919862890897" class="fw-semibold text-decoration-underline text-plum">+91 9862890897</a></span>
+            <button type="submit" class="btn-clinic-primary">Request Appointment</button>
+          </div>
+        </form>
+
+        <div id="appointmentSuccessBox" class="d-none text-center py-4">
+          <div class="clinic-icon-tile clinic-icon-tile-lg mx-auto mb-3">
+            <i class="bi bi-check2-circle fs-3" aria-hidden="true"></i>
+          </div>
+          <h3 class="font-display fs-4 fw-semibold mb-2">Appointment Request Noted</h3>
+          <p class="mb-4 text-muted-clinic">
+            Thank you, <strong id="apptConfirmName"></strong>. Our clinic desk will contact you on <strong id="apptConfirmPhone" class="tabular-nums"></strong> to confirm your visit slot.
+          </p>
+          <button type="button" class="btn-clinic-primary" data-bs-dismiss="modal">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

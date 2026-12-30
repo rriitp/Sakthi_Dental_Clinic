@@ -1,0 +1,138 @@
+<% layout("layouts/boilerplate") %>
+
+<section class="page-header-band">
+  <div class="clinic-container clinic-container-sm">
+    <p class="section-kicker">Sakthi Dental Clinic · Legal</p>
+    <h1 class="section-title page-hero-title mb-3">
+      Privacy Policy
+    </h1>
+    <p class="section-subtitle mb-0">
+      At Sakthi Dental Clinic, we are committed to protecting your privacy. This Privacy Policy outlines how we collect, use, store, and disclose information from visitors and users of our website.
+    </p>
+  </div>
+</section>
+
+<section class="section-py">
+  <div class="clinic-container clinic-container-sm privacy-prose">
+    <!-- 1. Information We Collect -->
+    <article class="privacy-section">
+      <h2 class="h3 fw-semibold mb-3">1. Information We Collect</h2>
+      <p>
+        We may collect personal identification information from users in several ways, including when users:
+      </p>
+      <ul class="mb-3">
+        <li>Visit our website</li>
+        <li>Fill out forms (e.g contact or appointment requests)</li>
+        <li>Engage with features, services, or resources on our site</li>
+      </ul>
+      <p>Types of information we may collect include:</p>
+      <ul class="mb-3">
+        <li>Name</li>
+        <li>Email address</li>
+        <li>Phone number</li>
+      </ul>
+      <p>
+        Users can visit our site anonymously. We only collect personal data when it is voluntarily submitted by users. Refusing to provide certain personal information may limit access to some site features or services.
+      </p>
+      <p>We may also gather non-personal identification information, such as:</p>
+      <ul class="mb-0">
+        <li>Browser type</li>
+        <li>Device details</li>
+        <li>Operating system</li>
+        <li>Internet service provider</li>
+        <li>Technical data related to user interaction with the site</li>
+      </ul>
+    </article>
+
+    <!-- 2. Cookies -->
+    <article class="privacy-section">
+      <h2 class="h3 fw-semibold mb-3">2. Cookies</h2>
+      <p>
+        Our website may use “cookies” to enhance the user experience. Cookies are small files stored on a user’s device for record-keeping purposes and to track preferences or site activity.
+      </p>
+      <p class="mb-0">
+        Users can set their browser to refuse cookies or alert them when cookies are being used. Please note that disabling cookies may affect some site functionality.
+      </p>
+    </article>
+
+    <!-- 3. How We Use Your Information -->
+    <article class="privacy-section">
+      <h2 class="h3 fw-semibold mb-3">3. How We Use Your Information</h2>
+      <p>Collected information may be used for the following purposes:</p>
+      <ul class="mb-0 d-flex flex-column gap-2">
+        <li><strong>To operate and manage the website:</strong> Ensuring content displays properly and services run smoothly.</li>
+        <li><strong>To improve customer service:</strong> Helping us respond to inquiries more efficiently.</li>
+        <li><strong>To enhance the website experience:</strong> Feedback provided may help us improve content, usability, and performance.</li>
+        <li><strong>To communicate via email:</strong> We may use the email address to respond to inquiries, appointments, or service updates.</li>
+      </ul>
+    </article>
+
+    <!-- 4. Data Security -->
+    <article class="privacy-section">
+      <h2 class="h3 fw-semibold mb-3">4. Data Security</h2>
+      <p class="mb-0">
+        We implement appropriate security measures for data collection, storage, and processing to safeguard your personal information from unauthorized access, alteration, or destruction.
+      </p>
+    </article>
+
+    <!-- 5. Information Sharing -->
+    <article class="privacy-section">
+      <h2 class="h3 fw-semibold mb-3">5. Information Sharing</h2>
+      <p>
+        We do not sell, trade, or rent personal identification information to third parties.
+      </p>
+      <p class="mb-0">
+        We may share general demographic data (not linked to any personal information) with trusted partners or affiliates to improve service delivery and site performance.
+      </p>
+    </article>
+
+    <!-- 6. Children's Privacy -->
+    <article class="privacy-section">
+      <h2 class="h3 fw-semibold mb-3">6. Children’s Privacy</h2>
+      <p class="mb-0">
+        In compliance with the Children’s Online Privacy Protection Act (COPPA), we do not knowingly collect any personal information from children under the age of 13. Our site is not intended to attract users below this age group.
+      </p>
+    </article>
+
+    <!-- 7. Changes to This Policy -->
+    <article class="privacy-section">
+      <h2 class="h3 fw-semibold mb-3">7. Changes to This Policy</h2>
+      <p class="mb-0">
+        Sakthi Dental Clinic may update this Privacy Policy from time to time. We encourage users to review this page periodically to stay informed about how we protect your information.
+      </p>
+    </article>
+
+    <!-- 8. Acceptance of Terms -->
+    <article class="privacy-section">
+      <h2 class="h3 fw-semibold mb-3">8. Acceptance of Terms</h2>
+      <p>
+        By using this website, you agree to this policy. If you do not accept our Privacy Policy, please do not use our website.
+      </p>
+      <p class="mb-0">
+        Continued use of the site following any updates will be deemed as your acceptance of the revised policy.
+      </p>
+    </article>
+
+    <!-- 9. Contact Us -->
+    <article>
+      <h2 class="h3 fw-semibold mb-3">9. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy or your interactions with our site, please contact us:
+      </p>
+      <div class="surface-lavender-card p-4 text-ink">
+        <p class="mb-2 d-flex align-items-start gap-2">
+          <i class="bi bi-geo-alt mt-1 text-plum" aria-hidden="true"></i>
+          <span><strong>Address:</strong> <%= clinicInfo.address %></span>
+        </p>
+        <p class="mb-2 d-flex align-items-center gap-2">
+          <i class="bi bi-envelope text-plum" aria-hidden="true"></i>
+          <span><strong>Email:</strong> <a href="mailto:<%= clinicInfo.email %>" class="text-decoration-underline text-plum"><%= clinicInfo.email %></a></span>
+        </p>
+        <p class="mb-0 d-flex align-items-center gap-2 tabular-nums">
+          <i class="bi bi-telephone text-plum" aria-hidden="true"></i>
+          <span><strong>Phone:</strong> <%= clinicInfo.phones.join(" / ") %></span>
+        </p>
+      </div>
+    </article>
+  </div>
+</section>

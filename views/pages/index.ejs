@@ -1,0 +1,336 @@
+<% layout("layouts/boilerplate") %>
+
+<!-- B. Hero Section -->
+<section class="hero-section">
+  <div class="clinic-container">
+    <div class="row g-5 align-items-stretch">
+      <div class="col-lg-6 d-flex flex-column justify-content-center">
+        <p class="section-kicker mb-3">
+          <span>Hosur, Tamil Nadu</span>
+          <span aria-hidden="true">·</span>
+          <span>Trusted Since 2004</span>
+          <span aria-hidden="true">·</span>
+          <span>Women, Children &amp; Families</span>
+        </p>
+
+        <h1 class="hero-headline mb-4">
+          Specialized Dental Care for Women, Children &amp; Families
+        </h1>
+
+        <p class="hero-subtext mb-4">
+          Experience compassionate, expert-led dental services tailored to your
+          needs, all in a modern and welcoming environment.
+        </p>
+
+        <div class="d-flex flex-wrap align-items-center gap-3 mt-2">
+          <button type="button" class="btn-clinic-primary" data-appointment-trigger>
+            Fix an Appointment
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </button>
+          <a href="/treatments" class="btn-clinic-secondary">
+            Explore Our Treatments
+          </a>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="hero-media-frame">
+          <img
+            src="/assets/images/hero-dental-care.jpg"
+            alt="Compassionate female dentist welcoming a mother and young child at Sakthi Dental Clinic in Hosur"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- Clinic Quick Info -->
+    <div class="hero-trust-strip">
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <p class="trust-item-label">Established</p>
+          <p class="trust-item-value tabular-nums">20+ Years in Hosur</p>
+          <p class="trust-item-note">Led by Founder Dr. Anupriya</p>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <p class="trust-item-label">Specialist Panel</p>
+          <p class="trust-item-value tabular-nums">9 Dental Doctors</p>
+          <p class="trust-item-note">Multi-specialty care under one roof</p>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <p class="trust-item-label">Consultation Hours</p>
+          <p class="trust-item-value tabular-nums">
+            <%= clinicInfo.dailyConsultHours %>
+          </p>
+          <p class="trust-item-note">Open Sunday through Saturday</p>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <p class="trust-item-label">Direct Desk</p>
+          <p class="trust-item-value tabular-nums">
+            <a
+              href="tel:<%= clinicInfo.phones[0].replace(/\s+/g, '') %>"
+              class="text-plum"
+            ><%= clinicInfo.phones[0] %></a>
+          </p>
+          <p class="trust-item-note"><%= clinicInfo.shortAddress %></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- C. Patient Assurance Banner: 3-image slideshow -->
+<section class="py-5 bg-lavender-band">
+  <div class="clinic-container py-2" data-reveal>
+    <div class="assurance-banner" id="assuranceBanner">
+
+      <div class="assurance-slides" aria-hidden="true">
+        <% [1, 2, 3].forEach(function(num) { %>
+          <img
+            src="/assets/images/Banner%20Images/Banner_img_<%= num %>.jpg"
+            alt=""
+            class="assurance-banner-bg assurance-slide <%= num === 1 ? 'active' : '' %>"
+          />
+        <% }); %>
+      </div>
+
+      <div class="assurance-banner-scrim" aria-hidden="true"></div>
+
+      <div class="assurance-banner-content">
+        <p class="small fw-semibold mb-2 assurance-kicker">
+          Patient Assurance · Sakthi Dental Clinic
+        </p>
+
+        <h2 class="font-display text-white mb-3 assurance-heading">
+          You are always in safe hands. We are ready to help, anytime.
+        </h2>
+
+        <p class="mb-4 assurance-copy">
+          Led by Dr. Anupriya with over 20 years of clinical excellence,
+          our team explains every step clearly so patients of all ages
+          feel calm and cared for.
+        </p>
+
+        <a href="/about" class="btn-clinic-outline btn-clinic-light">
+          Meet Dr. Anupriya &amp; Team
+          <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- D. Why Choose Sakthi Dental Clinic? -->
+<section class="section-py">
+  <div class="clinic-container">
+    <div class="row align-items-end g-3 mb-5" data-reveal>
+      <div class="col-lg-8">
+        <p class="section-kicker">Our Care Philosophy</p>
+        <h2 class="section-title mb-2">Why Choose Sakthi Dental Clinic?</h2>
+        <p class="section-subtitle mb-0">
+          Combining modern clinical precision with warmth, gentle
+          communication, and transparent guidance for every family member.
+        </p>
+      </div>
+
+      <div class="col-lg-4 text-lg-end">
+        <a href="/about" class="fw-semibold text-plum">
+          Learn About Our Clinic
+          <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="row g-4" data-reveal>
+      <% whyChoosePillars.forEach(function(pillar) { %>
+        <div class="col-md-6 col-lg-3">
+          <article class="clinic-card">
+            <div>
+              <div class="clinic-icon-tile <%= pillar.tone %>">
+                <i class="bi <%= pillar.icon %>" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-semibold mb-2"><%= pillar.title %></h3>
+              <p class="mb-0 clinic-card-copy"><%= pillar.description %></p>
+            </div>
+          </article>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<!-- E. Our Core Treatments -->
+<section class="section-py bg-lavender-band">
+  <div class="clinic-container">
+    <div class="row align-items-end g-3 mb-5" data-reveal>
+      <div class="col-lg-8">
+        <p class="section-kicker">Core Dental Services</p>
+        <h2 class="section-title mb-2">Explore Our Services</h2>
+        <p class="section-subtitle mb-0">
+          Thoughtful preventive, restorative, cosmetic, and orthodontic
+          treatments designed around comfort and lasting oral health.
+        </p>
+      </div>
+
+      <div class="col-lg-4 text-lg-end">
+        <a href="/treatments" class="btn-clinic-primary">
+          View Full List of Treatments
+          <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="row g-4" data-reveal>
+      <% homeCoreServices.forEach(function(service) { %>
+        <div class="col-md-6 col-lg-4">
+          <article class="clinic-card">
+            <div>
+              <div class="clinic-icon-tile <%= service.tone %>">
+                <i class="bi <%= service.icon %>" aria-hidden="true"></i>
+              </div>
+              <p class="small mb-1 text-subtle-clinic"><%= service.kicker %></p>
+              <h3 class="h5 fw-semibold mb-2"><%= service.title %></h3>
+              <p class="mb-4 clinic-card-copy"><%= service.summary %></p>
+            </div>
+
+            <a href="/treatments#<%= service.id %>" class="fw-semibold small text-plum">
+              Learn More
+              <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+            </a>
+          </article>
+        </div>
+      <% }); %>
+    </div>
+
+    <div class="text-center mt-5" data-reveal>
+      <a href="/treatments" class="btn-clinic-outline">
+        View Full List of Treatments (15 Services)
+        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- F. Testimonials -->
+<section class="section-py">
+  <div class="clinic-container">
+    <div class="text-center mx-auto mb-5" data-reveal>
+      <p class="section-kicker justify-content-center">Trusted by Hosur Families</p>
+      <h2 class="section-title mb-2">What Our Patients Say</h2>
+      <p class="section-subtitle mx-auto mb-0">
+        Real experiences from patients and parents who trust Sakthi Dental
+        Clinic with their families’ smiles.
+      </p>
+    </div>
+
+    <div class="row g-4" data-reveal>
+      <% testimonials.forEach(function(item) { %>
+        <div class="col-lg-4">
+          <article class="clinic-card">
+            <div>
+              <div class="star-row mb-3" aria-label="5 out of 5 stars">
+                <% [1, 2, 3, 4, 5].forEach(function() { %>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <% }); %>
+              </div>
+              <blockquote class="mb-4 testimonial-quote"><%= item.quote %></blockquote>
+            </div>
+
+            <div class="clinic-card-footer">
+              <p class="fw-semibold mb-0"><%= item.author %></p>
+              <p class="small mb-0 text-subtle-clinic"><%= item.role %></p>
+            </div>
+          </article>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<!-- G. Clinic Facilities -->
+<section class="section-py bg-lavender-band">
+  <div class="clinic-container">
+    <div class="row g-5 align-items-stretch" data-reveal>
+      <div class="col-lg-5">
+        <div class="hero-media-frame">
+          <img
+            src="/assets/images/treatment-pediatric.jpg"
+            alt="Smiling child and mother during a gentle pediatric dental consultation"
+          />
+        </div>
+      </div>
+
+      <div class="col-lg-7 d-flex flex-column justify-content-center">
+        <p class="section-kicker">Comfort &amp; Accessibility</p>
+        <h2 class="section-title mb-2">Our Clinic Facilities</h2>
+        <p class="section-subtitle mb-4">
+          Thoughtfully equipped in Anthivadi, Hosur so parents, children,
+          and senior patients can visit comfortably without stress.
+        </p>
+
+        <div class="surface-card px-4">
+          <% facilities.forEach(function(facility) { %>
+            <div class="facility-item">
+              <div class="facility-icon">
+                <i class="bi <%= facility.icon %>" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="h6 fw-semibold mb-1"><%= facility.title %></h3>
+                <p class="small mb-0 text-muted-clinic">
+                  <%= facility.description %>
+                </p>
+              </div>
+            </div>
+          <% }); %>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- H. Final CTA -->
+<section class="section-py">
+  <div class="clinic-container" data-reveal>
+    <div class="final-cta-panel">
+      <p class="section-kicker justify-content-center">Schedule Your Visit</p>
+      <h2 class="section-title mb-3">Your Smile Deserves the Best Care</h2>
+      <p class="section-subtitle mx-auto mb-4">
+        Take the first step towards a healthier, brighter smile.
+        Schedule your visit with our experienced dental team.
+      </p>
+
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <button type="button" class="btn-clinic-primary" data-appointment-trigger>
+          Fix an Appointment
+          <i class="bi bi-calendar-check" aria-hidden="true"></i>
+        </button>
+
+        <a href="/contact" class="btn-clinic-outline">
+          Contact Clinic Desk
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Patient Assurance Slideshow -->
+<script>
+  (() => {
+    const slides = document.querySelectorAll(
+      "#assuranceBanner .assurance-slide"
+    );
+
+    if (slides.length < 2) return;
+
+    let current = 0;
+
+    setInterval(() => {
+      slides[current].classList.remove("active");
+      current = (current + 1) % slides.length;
+      slides[current].classList.add("active");
+    }, 1000);
+  })();
+</script>
