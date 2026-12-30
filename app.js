@@ -18,19 +18,27 @@ const {
     homeCoreServices,
     testimonials,
     facilities,
+    doctors: fallbackDoctors,
+    treatments: fallbackTreatments,
+    faqs: fallbackFaqs,
 } = require("./init/data");
 
 // MongoDB Connection (supports Vercel / MongoDB Atlas via MONGO_URL env var)
 const MONGO_URL = process.env.MONGO_URL || "mongodb://127.0.0.1:27017/sakthiDental";
+const HAS_CLOUD_DB = Boolean(process.env.MONGO_URL);
+const IS_VERCEL = Boolean(process.env.VERCEL);
 
 let dbPromise = null;
 function connectDB() {
+    if (IS_VERCEL && !HAS_CLOUD_DB) {
+        return Promise.resolve(null);
+    }
     if (mongoose.connection.readyState === 1) {
         return Promise.resolve(mongoose.connection);
     }
     if (!dbPromise) {
         dbPromise = mongoose
-            .connect(MONGO_URL)
+            .connect(MONGO_URL, { serverSelectionTimeoutMS: 5000 })
             .then((conn) => {
                 console.log("connected to DB");
                 return conn;
@@ -65,14 +73,14 @@ app.use((req, res, next) => {
     next();
 });
 
-// Ensure MongoDB connection before DB-backed routes (serverless friendly)
+// Attach MongoDB when available; read routes gracefully fall back to seed data if unavailable
 async function ensureDB(req, res, next) {
     try {
         await connectDB();
-        next();
     } catch (err) {
-        next(err);
+        console.warn("MongoDB unavailable, using fallback data:", err.message);
     }
+    next();
 }
 
 // app.get("/", (req, res) => {
@@ -93,8 +101,12 @@ app.get("/", (req, res) => {
 
 // About Route
 app.get("/about", ensureDB, async (req, res) => {
-    const doctors = await Doctor.find({});
-    
+    let doctors = fallbackDoctors;
+    if (mongoose.connection.readyState === 1) {
+        const dbDoctors = await Doctor.find({});
+        if (dbDoctors.length > 0) doctors = dbDoctors;
+    }
+
     res.render("pages/about", {
         activePage: "about",
         pageTitle: "About Us | Sakthi Dental Clinic",
@@ -104,7 +116,11 @@ app.get("/about", ensureDB, async (req, res) => {
 
 // Treatments Route
 app.get("/treatments", ensureDB, async (req, res) => {
-    const treatments = await Treatment.find({});
+    let treatments = fallbackTreatments;
+    if (mongoose.connection.readyState === 1) {
+        const dbTreatments = await Treatment.find({});
+        if (dbTreatments.length > 0) treatments = dbTreatments;
+    }
 
     const categories = Treatment.getCategories();
 
@@ -118,7 +134,11 @@ app.get("/treatments", ensureDB, async (req, res) => {
 
 // FAQ Route
 app.get("/faq", ensureDB, async (req, res) => {
-    const faqs = await Faq.find({});
+    let faqs = fallbackFaqs;
+    if (mongoose.connection.readyState === 1) {
+        const dbFaqs = await Faq.find({});
+        if (dbFaqs.length > 0) faqs = dbFaqs;
+    }
 
     res.render("pages/faq", {
         activePage: "faq",
@@ -145,8 +165,14 @@ app.get("/privacy", (req, res) => {
 
 // Appointment Create Route
 app.post("/appointments", ensureDB, async (req, res) => {
-    const newAppointment = new Appointment(req.body);
+    if (mongoose.connection.readyState !== 1) {
+        return res.status(503).json({
+            ok: false,
+            message: "Database not configured. Please call the clinic directly.",
+        });
+    }
 
+    const newAppointment = new Appointment(req.body);
     await newAppointment.save();
 
     res.redirect("/");
@@ -154,8 +180,14 @@ app.post("/appointments", ensureDB, async (req, res) => {
 
 // Contact Create Route
 app.post("/contact", ensureDB, async (req, res) => {
-    const newContact = new Contact(req.body);
+    if (mongoose.connection.readyState !== 1) {
+        return res.status(503).json({
+            ok: false,
+            message: "Database not configured. Please email or call the clinic directly.",
+        });
+    }
 
+    const newContact = new Contact(req.body);
     await newContact.save();
 
     res.redirect("/");
