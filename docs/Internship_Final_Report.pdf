@@ -1,0 +1,1337 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R 10 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 33445 >>
+stream
+0.102 0.043 0.267 rg
+BT /F_B 19.00 Tf 1 0 0 1 193.66 776.89 Tm (Internship Final Report) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 10.50 Tf 1 0 0 1 54.00 748.39 Tm (Student) Tj ET
+BT /F_B 10.50 Tf 1 0 0 1 95.99 748.39 Tm (Name:) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 131.01 748.39 Tm (Rahul) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 161.36 748.39 Tm (Raj) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 10.50 Tf 1 0 0 1 54.00 733.79 Tm (University:) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 111.19 733.79 Tm (IIT) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 126.35 733.79 Tm (Patna) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 10.50 Tf 1 0 0 1 54.00 719.19 Tm (Internship) Tj ET
+BT /F_B 10.50 Tf 1 0 0 1 107.67 719.19 Tm (Duration:) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 157.25 719.19 Tm (December) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 208.60 719.19 Tm (1st,) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 228.44 719.19 Tm (2026) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 254.72 719.19 Tm (-) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 261.13 719.19 Tm (December) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 312.48 719.19 Tm (31st,) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 338.16 719.19 Tm (2026) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 10.50 Tf 1 0 0 1 54.00 704.59 Tm (Company:) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 108.25 704.59 Tm (ShadowFox) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 10.50 Tf 1 0 0 1 54.00 689.99 Tm (Role:) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 83.17 689.99 Tm (Full) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 103.00 689.99 Tm (Stack) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 132.18 689.99 Tm (Developer) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 10.50 Tf 1 0 0 1 54.00 675.39 Tm (Mentor:) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 95.41 675.39 Tm (Mr.) Tj ET
+BT /F_R 10.50 Tf 1 0 0 1 113.49 675.39 Tm (Dharshan) Tj ET
+0.420 0.420 0.420 RG 0.65 w
+54.00 664.29 m 541.28 664.29 l S
+0.000 0.000 0.000 rg
+BT /F_B 11.80 Tf 1 0 0 1 54.00 641.49 Tm (Objectives) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 628.34 Tm (The) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 75.30 628.34 Tm (primary) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 111.33 628.34 Tm (objective) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 152.98 628.34 Tm (of) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 166.14 628.34 Tm (this) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 185.91 628.34 Tm (internship) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 231.12 628.34 Tm (at) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 244.28 628.34 Tm (ShadowFox) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 298.13 628.34 Tm (was) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 319.93 628.34 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 333.10 628.34 Tm (design) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 365.59 628.34 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 386.39 628.34 Tm (develop) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 423.97 628.34 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 434.59 628.34 Tm (modern,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 473.69 628.34 Tm (responsive,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 526.01 628.34 Tm (and) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 615.94 Tm (patient-focused) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 119.22 615.94 Tm (web) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 138.65 615.94 Tm (application) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 185.05 615.94 Tm (for) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 198.38 615.94 Tm (Sakthi) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 228.49 615.94 Tm (Dental) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 259.10 615.94 Tm (Clinic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 286.66 615.94 Tm (\(Hosur,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 319.31 615.94 Tm (Tamil) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 344.32 615.94 Tm (Nadu\)) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 371.90 615.94 Tm (tailored) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 404.56 615.94 Tm (for) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 417.88 615.94 Tm (women,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 452.57 615.94 Tm (children,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 489.81 615.94 Tm (families,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 526.01 615.94 Tm (and) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 603.54 Tm (senior) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 83.21 603.54 Tm (citizens.) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 120.56 603.54 Tm (Moving) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 154.35 603.54 Tm (beyond) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 188.66 603.54 Tm (static) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 214.31 603.54 Tm (mockups,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 257.76 603.54 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 274.77 603.54 Tm (project) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 306.53 603.54 Tm (was) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 327.09 603.54 Tm (engineered) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 377.17 603.54 Tm (as) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 391.13 603.54 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 400.51 603.54 Tm (dynamic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 438.88 603.54 Tm (web) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 459.95 603.54 Tm (application) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 508.00 603.54 Tm (with) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 528.56 603.54 Tm (the) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 591.14 Tm (following) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 92.15 591.14 Tm (core) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 112.49 591.14 Tm (goals:) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 575.14 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 575.14 Tm (Build) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 94.92 575.14 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 102.57 575.14 Tm (clean,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 129.56 575.14 Tm (accessible) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 174.85 575.14 Tm (multi-page) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 220.14 575.14 Tm (interface) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 257.80 575.14 Tm (\(Home,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 290.37 575.14 Tm (About) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 316.85 575.14 Tm (Us,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 333.15 575.14 Tm (Treatments,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 384.53 575.14 Tm (FAQs,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 413.03 575.14 Tm (Contact) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 447.13 575.14 Tm (Us,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 463.42 575.14 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 481.26 575.14 Tm (Privacy) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 513.83 575.14 Tm (Policy\)) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 562.84 Tm (reflecting) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 111.67 562.84 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 126.93 562.84 Tm (clinic\222s) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 156.42 562.84 Tm (welcoming) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 202.19 562.84 Tm (lavender,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 242.37 562.84 Tm (white,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 268.81 562.84 Tm (plum,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 293.73 562.84 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 311.54 562.84 Tm (medical-blue) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 365.96 562.84 Tm (brand) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 391.90 562.84 Tm (identity.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 548.04 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 548.04 Tm (Implement) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 118.07 548.04 Tm (reusable) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 156.52 548.04 Tm (templates) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 199.55 548.04 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 218.17 548.04 Tm (layouts) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 250.51 548.04 Tm (using) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 275.74 548.04 Tm (Node.js,) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 314.69 548.04 Tm (Express.js,) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 366.36 548.04 Tm (EJS,) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 389.55 548.04 Tm (and) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 409.18 548.04 Tm (ejs-mate) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 449.66 548.04 Tm (paired) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 478.45 548.04 Tm (with) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 498.07 548.04 Tm (Bootstrap) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 72.00 535.74 Tm (5.3.2) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 92.35 535.74 Tm (,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 97.44 535.74 Tm (custom) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 129.47 535.74 Tm (CSS3) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 155.91 535.74 Tm (design) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 185.42 535.74 Tm (tokens,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 217.46 535.74 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 235.27 535.74 Tm (Vanilla) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 265.28 535.74 Tm (JavaScript.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 520.94 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 520.94 Tm (Store) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 97.65 520.94 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 116.70 520.94 Tm (serve) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 142.86 520.94 Tm (dynamic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 180.72 520.94 Tm (clinic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 204.84 520.94 Tm (content) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 238.64 520.94 Tm (\(doctors,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 278.02 520.94 Tm (treatments,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 327.57 520.94 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 346.62 520.94 Tm (FAQs\)) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 376.84 520.94 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 395.89 520.94 Tm (persist) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 426.62 520.94 Tm (user-submitted) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 490.92 520.94 Tm (appointment) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 508.64 Tm (requests) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 109.64 508.64 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 127.45 508.64 Tm (contact) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 159.49 508.64 Tm (inquiries) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 196.11 508.64 Tm (using) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 220.52 508.64 Tm (MongoDB) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 266.26 508.64 Tm (and) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 285.07 508.64 Tm (Mongoose) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 330.81 508.64 Tm (.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 493.84 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 493.84 Tm (Provide) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 107.54 493.84 Tm (rich,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 129.34 493.84 Tm (responsive) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 178.11 493.84 Tm (interactivity\227including) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 273.66 493.84 Tm (category) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 313.27 493.84 Tm (filtering,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 349.82 493.84 Tm (live) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 368.07 493.84 Tm (search,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 402.59 493.84 Tm (expandable) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 454.43 493.84 Tm (treatment) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 497.59 493.84 Tm (details,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 531.10 493.84 Tm (an) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 481.54 Tm (appointment) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 124.90 481.54 Tm (booking) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 159.50 481.54 Tm (modal,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 189.50 481.54 Tm (FAQ) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 210.85 481.54 Tm (accordion) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 253.07 481.54 Tm (controls,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 290.19 481.54 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 308.00 481.54 Tm (validated) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 347.17 481.54 Tm (form) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 368.01 481.54 Tm (submissions.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 466.74 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 466.74 Tm (Apply) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 98.71 466.74 Tm (web) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 119.32 466.74 Tm (best) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 140.44 466.74 Tm (practices) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 180.88 466.74 Tm (including) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 220.82 466.74 Tm (SEO/OpenGraph) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 294.33 466.74 Tm (metadata,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 338.85 466.74 Tm (ARIA) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 364.03 466.74 Tm (accessibility) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 416.67 466.74 Tm (attributes,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 460.67 466.74 Tm (scroll-reveal) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 513.82 466.74 Tm (motion) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 454.44 Tm (respecting) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 116.76 454.44 Tm (reduced-motion) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 182.88 454.44 Tm (preferences,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 236.28 454.44 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 254.09 454.44 Tm (reliable) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 286.13 454.44 Tm (image) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 313.59 454.44 Tm (fallback) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 347.16 454.44 Tm (handling.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 11.80 Tf 1 0 0 1 54.00 426.49 Tm (Tasks and Responsibilities) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 413.34 Tm (Working) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 91.21 413.34 Tm (on) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 105.04 413.34 Tm (the) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 121.42 413.34 Tm (Sakthi_Dental) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 182.04 413.34 Tm (_Clinic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 213.16 413.34 Tm (codebase,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 259.04 413.34 Tm (I) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 265.23 413.34 Tm (planned,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 304.00 413.34 Tm (structured,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 350.88 413.34 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 369.80 413.34 Tm (built) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 390.24 413.34 Tm (both) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 411.70 413.34 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 428.08 413.34 Tm (responsive) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 475.98 413.34 Tm (frontend) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 513.21 413.34 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 532.13 413.34 Tm (its) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 400.94 Tm (supporting) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 99.27 400.94 Tm (Express/MongoDB) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 178.10 400.94 Tm (data) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 198.45 400.94 Tm (layer:) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 384.94 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 72.00 384.94 Tm (Project) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 105.86 384.94 Tm (Architecture) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 162.61 384.94 Tm (&) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 172.06 384.94 Tm (Routing) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 209.45 384.94 Tm (\(app.js\):) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 247.88 384.94 Tm (Configured) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 295.49 384.94 Tm (an) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 308.51 384.94 Tm (Express) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 344.40 384.94 Tm (5) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 352.33 384.94 Tm (server) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 380.60 384.94 Tm (\(port) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 402.26 384.94 Tm (8080\)) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 428.50 384.94 Tm (with) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 447.62 384.94 Tm (ejs-mate) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 485.55 384.94 Tm (layouts,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 519.92 384.94 Tm (static) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 372.64 Tm (asset) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 96.75 372.64 Tm (serving,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 131.67 372.64 Tm (URL-encoded/JSON) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 217.96 372.64 Tm (body) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 240.69 372.64 Tm (parsing,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 276.12 372.64 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 294.27 372.64 Tm (shared) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 325.13 372.64 Tm (clinic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 348.35 372.64 Tm (metadata) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 389.38 372.64 Tm (via) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 403.96 372.64 Tm (res.locals.clinicInfo) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 480.75 372.64 Tm (.) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 486.18 372.64 Tm (Built) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 506.86 372.64 Tm (six) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 520.92 372.64 Tm (page) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 360.34 Tm (routes) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 100.18 360.34 Tm (\() Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 103.23 360.34 Tm (/,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 111.06 360.34 Tm (/about,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 141.79 360.34 Tm (/treatments,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 192.86 360.34 Tm (/faq,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 213.41 360.34 Tm (/contact,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 250.75 360.34 Tm (/privacy) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 282.27 360.34 Tm (\)) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 288.07 360.34 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 306.08 360.34 Tm (two) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 323.07 360.34 Tm (form) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 344.12 360.34 Tm (submission) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 392.64 360.34 Tm (endpoints) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 435.08 360.34 Tm (\() Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 438.12 360.34 Tm (POST) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 465.79 360.34 Tm (/appointments) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 526.01 360.34 Tm (and) Tj ET
+0.000 0.000 0.000 rg
+BT /F_I 9.15 Tf 1 0 0 1 72.00 348.04 Tm (POST) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 99.45 348.04 Tm (/contact) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 131.50 348.04 Tm (\),) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 139.63 348.04 Tm (alongside) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 181.34 348.04 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 188.98 348.04 Tm (modular) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 224.57 348.04 Tm (controllers/contactController.js) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 350.18 348.04 Tm (handler.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 333.24 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 72.00 333.24 Tm (Database) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 117.26 333.24 Tm (Modeling) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 161.98 333.24 Tm (&) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 173.16 333.24 Tm (Seeding) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 213.32 333.24 Tm (\(models/,) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 258.06 333.24 Tm (init/\):) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 284.99 333.24 Tm (Designed) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 328.22 333.24 Tm (five) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 347.03 333.24 Tm (Mongoose) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 394.33 333.24 Tm (schemas\227) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 440.10 333.24 Tm (Doctor,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 474.16 333.24 Tm (Treatment,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 522.97 333.24 Tm (Faq,) Tj ET
+0.000 0.000 0.000 rg
+BT /F_I 9.15 Tf 1 0 0 1 72.00 320.94 Tm (Appointment) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 123.37 320.94 Tm (,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 130.43 320.94 Tm (and) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 150.21 320.94 Tm (Contact) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 181.74 320.94 Tm (\227connected) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 237.63 320.94 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 249.77 320.94 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 267.00 320.94 Tm (local) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 290.33 320.94 Tm (sakthiDental) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 345.20 320.94 Tm (MongoDB) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 390.40 320.94 Tm (database.) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 435.10 320.94 Tm (Added) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 466.07 320.94 Tm (schema) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 502.62 320.94 Tm (validation) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 308.64 Tm (\(required) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 111.33 308.64 Tm (fields,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 137.95 308.64 Tm (trimming,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 178.28 308.64 Tm (max) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 198.28 308.64 Tm (lengths,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 233.05 308.64 Tm (regex) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 258.65 308.64 Tm (email/phone) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 311.22 308.64 Tm (checks\)) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 345.45 308.64 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 363.44 308.64 Tm (static) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 387.51 308.64 Tm (helper) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 415.66 308.64 Tm (methods) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 453.46 308.64 Tm (on) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 466.36 308.64 Tm (Treatment) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 510.77 308.64 Tm (\() Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 513.82 308.64 Tm (findAll,) Tj ET
+0.000 0.000 0.000 rg
+BT /F_I 9.15 Tf 1 0 0 1 72.00 296.34 Tm (findByCategory,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 139.71 296.34 Tm (findById,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 177.93 296.34 Tm (getCategories) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 234.90 296.34 Tm (\).) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 243.10 296.34 Tm (Created) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 278.27 296.34 Tm (init/index.js) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 326.15 296.34 Tm (and) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 344.03 296.34 Tm (init/data.js) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 387.84 296.34 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 398.08 296.34 Tm (seed) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 420.54 296.34 Tm (doctors,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 455.70 296.34 Tm (15) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 468.49 296.34 Tm (treatments) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 514.33 296.34 Tm (across) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 284.04 Tm (5) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 79.63 284.04 Tm (categories,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 126.93 284.04 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 144.74 284.04 Tm (14) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 157.46 284.04 Tm (FAQs.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 269.24 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 72.00 269.24 Tm (Reusable) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 116.11 269.24 Tm (Layout) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 149.52 269.24 Tm (&) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 159.55 269.24 Tm (Partials) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 196.04 269.24 Tm (\(views/\):) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 236.07 269.24 Tm (Built) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 257.29 269.24 Tm (layouts/boilerplate.ejs) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 348.71 269.24 Tm (with) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 368.40 269.24 Tm (SEO) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 391.15 269.24 Tm (description,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 441.36 269.24 Tm (OpenGraph,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 495.14 269.24 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 513.83 269.24 Tm (Twitter) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 256.94 Tm (meta) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 95.48 256.94 Tm (tags,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 118.46 256.94 Tm (Google) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 151.11 256.94 Tm (Fonts) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 177.13 256.94 Tm (\() Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 180.18 256.94 Tm (Fraunces) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 221.46 256.94 Tm (and) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 239.87 256.94 Tm (Plus) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 260.81 256.94 Tm (Jakarta) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 293.96 256.94 Tm (Sans) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 314.81 256.94 Tm (\),) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 323.54 256.94 Tm (Bootstrap) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 365.85 256.94 Tm (5.3.2,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 391.88 256.94 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 410.29 256.94 Tm (Bootstrap) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 452.59 256.94 Tm (Icons) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 477.61 256.94 Tm (1.11.3.) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 508.73 256.94 Tm (Created) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 244.64 Tm (reusable) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 109.92 244.64 Tm (partials) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 142.24 244.64 Tm (for) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 155.74 244.64 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 171.28 244.64 Tm (sticky) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 196.97 244.64 Tm (navigation) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 241.51 244.64 Tm (bar) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 257.56 244.64 Tm (\() Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 260.60 244.64 Tm (navbar.ejs) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 302.82 244.64 Tm (\),) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 311.23 244.64 Tm (structured) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 354.74 244.64 Tm (footer) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 380.95 244.64 Tm (\() Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 384.00 244.64 Tm (footer.ejs) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 421.64 244.64 Tm (\),) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 430.05 244.64 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 448.14 244.64 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 463.68 244.64 Tm (global) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 490.92 244.64 Tm (appointment) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 232.34 Tm (booking) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 106.59 232.34 Tm (modal) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 134.06 232.34 Tm (\() Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 137.10 232.34 Tm (appointmentModal.ejs) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 226.63 232.34 Tm (\).) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 217.54 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 72.00 217.54 Tm (Custom) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 109.57 217.54 Tm (Styling) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 143.58 217.54 Tm (&) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 153.69 217.54 Tm (Design) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 187.71 217.54 Tm (System) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 223.77 217.54 Tm (\(public/css/style.css\):) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 322.38 217.54 Tm (Authored) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 363.02 217.54 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 371.62 217.54 Tm (responsive) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 419.38 217.54 Tm (stylesheet) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 464.08 217.54 Tm (using) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 489.47 217.54 Tm (CSS) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 511.79 217.54 Tm (custom) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 205.24 Tm (properties) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 115.90 205.24 Tm (for) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 129.78 205.24 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 145.71 205.24 Tm (clinic\222s) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 175.86 205.24 Tm (palette) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 206.55 205.24 Tm (\(soft) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 227.55 205.24 Tm (lavender) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 265.86 205.24 Tm (surfaces,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 306.19 205.24 Tm (white) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 330.76 205.24 Tm (canvas,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 365.50 205.24 Tm (plum) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 388.54 205.24 Tm (#5b3e96) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 424.16 205.24 Tm (,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 429.91 205.24 Tm (medical) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 464.65 205.24 Tm (blue) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 485.16 205.24 Tm (#2b4c7e) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 520.26 205.24 Tm (,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 526.01 205.24 Tm (and) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 192.94 Tm (rose) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 92.34 192.94 Tm (#b5487a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 127.96 192.94 Tm (\),) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 136.09 192.94 Tm (balanced) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 175.78 192.94 Tm (shadows,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 216.97 192.94 Tm (rounded) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 253.10 192.94 Tm (cards,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 280.56 192.94 Tm (smooth) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 313.10 192.94 Tm (scrolling,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 351.75 192.94 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 369.56 192.94 Tm (clear) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 391.93 192.94 Tm (keyboard) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 432.12 192.94 Tm (focus) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 456.53 192.94 Tm (outlines.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 178.14 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 72.00 178.14 Tm (Interactive) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 121.69 178.14 Tm (Vanilla) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 155.11 178.14 Tm (JavaScript) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 205.31 178.14 Tm (\(public/js/script.js\):) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 293.12 178.14 Tm (Implemented) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 349.93 178.14 Tm (nine) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 371.15 178.14 Tm (modular) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 408.13 178.14 Tm (UI) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 421.20 178.14 Tm (features:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 460.72 178.14 Tm (sticky) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 487.52 178.14 Tm (header) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 519.93 178.14 Tm (scroll) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 165.84 Tm (shadow;) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 108.62 165.84 Tm (auto-closing) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 160.50 165.84 Tm (mobile) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 190.00 165.84 Tm (navigation) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 234.26 165.84 Tm (drawer;) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 267.31 165.84 Tm (IntersectionObserver) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 354.78 165.84 Tm (scroll-reveal) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 406.64 165.84 Tm (animations) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 453.43 165.84 Tm (with) Tj ET
+0.000 0.000 0.000 rg
+BT /F_I 9.15 Tf 1 0 0 1 72.00 153.54 Tm (prefers-reduced-motion) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 171.80 153.54 Tm (support;) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 209.57 153.54 Tm (automatic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 253.94 153.54 Tm (image) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 283.56 153.54 Tm (error) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 307.58 153.54 Tm (fallback) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 343.31 153.54 Tm (boxes;) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 374.97 153.54 Tm (smooth) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 409.68 153.54 Tm (back-to-top) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 460.15 153.54 Tm (button;) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 492.84 153.54 Tm (async) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 521.44 153.54 Tm (fetch) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 141.24 Tm (submission) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 120.57 141.24 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 138.64 141.24 Tm (validation) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 180.11 141.24 Tm (for) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 193.59 141.24 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 209.12 141.24 Tm (Appointment) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 263.30 141.24 Tm (Modal) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 291.02 141.24 Tm (\(with) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 313.15 141.24 Tm (treatment) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 354.60 141.24 Tm (pre-selection) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 409.79 141.24 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 427.87 141.24 Tm (confirmation) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 480.51 141.24 Tm (view\);) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 507.21 141.24 Tm (dynamic) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 128.94 Tm (Treatments) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 122.60 128.94 Tm (catalog) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 156.44 128.94 Tm (with) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 177.04 128.94 Tm (category) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 216.47 128.94 Tm (tabs,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 240.64 128.94 Tm (live) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 258.70 128.94 Tm (search,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 293.03 128.94 Tm (result) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 319.74 128.94 Tm (counter,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 357.13 128.94 Tm (empty-state) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 409.26 128.94 Tm (reset,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 436.48 128.94 Tm (Read) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 462.68 128.94 Tm (More) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 487.86 128.94 Tm (/) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 494.73 128.94 Tm (Show) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 521.95 128.94 Tm (Less) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 116.64 Tm (toggles,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 106.80 116.64 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 124.82 116.64 Tm (URL-hash) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 168.77 116.64 Tm (deep-link) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 208.65 116.64 Tm (highlighting;) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 260.25 116.64 Tm (FAQs) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 286.38 116.64 Tm (live) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 302.87 116.64 Tm (search) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 333.08 116.64 Tm (and) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 351.11 116.64 Tm (Expand) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 384.89 116.64 Tm (All) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 397.81 116.64 Tm (/) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 403.11 116.64 Tm (Collapse) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 441.47 116.64 Tm (All) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 454.39 116.64 Tm (controls;) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 491.73 116.64 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 509.75 116.64 Tm (Contact) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 104.34 Tm (Us) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 85.73 104.34 Tm (form) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 106.57 104.34 Tm (validation) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 147.77 104.34 Tm (with) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 166.58 104.34 Tm (confirmation) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 218.96 104.34 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 236.77 104.34 Tm (reset) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 259.66 104.34 Tm (states.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 89.54 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 72.00 89.54 Tm (Content) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 111.13 89.54 Tm (&) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 122.31 89.54 Tm (Media) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 152.81 89.54 Tm (Integration) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 204.66 89.54 Tm (\(public/assets/\):) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 278.88 89.54 Tm (Integrated) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 324.66 89.54 Tm (clinic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 349.57 89.54 Tm (logos,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 378.56 89.54 Tm (banner) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 411.62 89.54 Tm (images,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 448.23 89.54 Tm (amenity) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 484.84 89.54 Tm (icons) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 510.77 89.54 Tm (\(central) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 77.24 Tm (location,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 110.39 77.24 Tm (parking,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 147.25 77.24 Tm (daily) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 170.38 77.24 Tm (doctors,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 207.24 77.24 Tm (pickup/drop-off,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 274.61 77.24 Tm (wheelchair) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 322.66 77.24 Tm (access\),) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 361.04 77.24 Tm (Dr.) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 377.54 77.24 Tm (Anupriya\222s) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 424.57 77.24 Tm (profile) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 453.80 77.24 Tm (photo,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 483.55 77.24 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 503.13 77.24 Tm (individual) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 64.94 Tm (visuals) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 102.51 64.94 Tm (for) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 115.73 64.94 Tm (all) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 127.43 64.94 Tm (15) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 140.15 64.94 Tm (dental) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 167.62 64.94 Tm (treatments.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F_R 3 0 R /F_B 4 0 R /F_I 5 0 R /F_BI 6 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 34852 >>
+stream
+0.000 0.000 0.000 rg
+BT /F_B 11.80 Tf 1 0 0 1 54.00 784.09 Tm (Learning Outcomes) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 770.94 Tm (Building) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 92.15 770.94 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 110.47 770.94 Tm (Sakthi) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 141.49 770.94 Tm (Dental) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 173.54 770.94 Tm (Clinic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 201.50 770.94 Tm (project) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 234.56 770.94 Tm (end-to-end) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 284.42 770.94 Tm (provided) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 325.11 770.94 Tm (practical) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 364.78 770.94 Tm (experience) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 415.14 770.94 Tm (across) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 447.68 770.94 Tm (both) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 471.08 770.94 Tm (modern) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 507.70 770.94 Tm (frontend) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 758.54 Tm (engineering) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 104.37 758.54 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 122.17 758.54 Tm (full-stack) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 160.82 758.54 Tm (web) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 180.14 758.54 Tm (fundamentals:) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 742.54 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 72.00 742.54 Tm (Full-Stack) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 118.80 742.54 Tm (MVC) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 142.22 742.54 Tm (Web) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 164.61 742.54 Tm (Development:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 228.19 742.54 Tm (Learned) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 264.85 742.54 Tm (how) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 284.71 742.54 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 295.42 742.54 Tm (connect) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 330.55 742.54 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 338.71 742.54 Tm (responsive) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 386.04 742.54 Tm (Bootstrap/EJS) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 447.61 742.54 Tm (frontend) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 484.26 742.54 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 494.97 742.54 Tm (an) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 508.23 742.54 Tm (Express) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 730.24 Tm (5) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 79.63 730.24 Tm (backend) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 116.77 730.24 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 134.58 730.24 Tm (MongoDB) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 177.81 730.24 Tm (database) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 218.00 730.24 Tm (using) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 242.41 730.24 Tm (clean) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 266.83 730.24 Tm (separation) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 312.10 730.24 Tm (across) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 341.59 730.24 Tm (models/) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 373.63 730.24 Tm (,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 378.72 730.24 Tm (controllers/) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 423.47 730.24 Tm (,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 428.55 730.24 Tm (views/) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 453.97 730.24 Tm (,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 459.06 730.24 Tm (public/) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 485.51 730.24 Tm (,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 490.59 730.24 Tm (and) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 508.40 730.24 Tm (init/) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 522.64 730.24 Tm (.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 715.44 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 72.00 715.44 Tm (Reusable) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 116.16 715.44 Tm (Templating) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 168.43 715.44 Tm (&) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 178.51 715.44 Tm (Design) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 212.49 715.44 Tm (Tokens:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 251.05 715.44 Tm (Gained) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 284.02 715.44 Tm (proficiency) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 331.23 715.44 Tm (in) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 341.83 715.44 Tm (ejs-mate) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 380.38 715.44 Tm (layout) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 408.27 715.44 Tm (inheritance,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 459.05 715.44 Tm (shared) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 490.50 715.44 Tm (partials,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 526.01 715.44 Tm (and) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 703.14 Tm (CSS) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 93.36 703.14 Tm (custom) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 125.39 703.14 Tm (properties) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 168.62 703.14 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 178.79 703.14 Tm (maintain) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 215.92 703.14 Tm (visual) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 241.86 703.14 Tm (consistency) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 292.20 703.14 Tm (across) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 321.69 703.14 Tm (six) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 335.42 703.14 Tm (distinct) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 366.44 703.14 Tm (pages) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 393.91 703.14 Tm (with) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 412.73 703.14 Tm (minimal) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 446.79 703.14 Tm (duplication.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 688.34 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 72.00 688.34 Tm (Modular) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 113.90 688.34 Tm (Vanilla) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 149.72 688.34 Tm (JavaScript) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 202.33 688.34 Tm (&) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 215.26 688.34 Tm (Accessibility:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 280.58 688.34 Tm (Strengthened) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 341.84 688.34 Tm (skills) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 367.99 688.34 Tm (in) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 381.43 688.34 Tm (writing) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 414.20 688.34 Tm (clean,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 444.94 688.34 Tm (dependency-free) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 519.93 688.34 Tm (DOM) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 676.04 Tm (interactions\227including) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 170.59 676.04 Tm (live) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 190.85 676.04 Tm (filtering,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 229.41 676.04 Tm (deep-link) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 273.07 676.04 Tm (highlighting,) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 328.44 676.04 Tm (IntersectionObserver) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 419.90 676.04 Tm (animations,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 473.22 676.04 Tm (ARIA) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 501.10 676.04 Tm (attributes,) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 663.74 Tm (keyboard) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 112.18 663.74 Tm (focus) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 136.60 663.74 Tm (styles,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 165.07 663.74 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 182.88 663.74 Tm (reduced-motion) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 249.00 663.74 Tm (fallbacks.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 648.94 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 72.00 648.94 Tm (Dual-Layer) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 122.14 648.94 Tm (Form) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 147.86 648.94 Tm (Validation) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 194.43 648.94 Tm (&) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 203.89 648.94 Tm (Async) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 234.20 648.94 Tm (Requests:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 281.28 648.94 Tm (Practiced) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 322.27 648.94 Tm (pairing) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 352.59 648.94 Tm (real-time) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 391.03 648.94 Tm (client-side) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 435.07 648.94 Tm (validation) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 476.58 648.94 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 494.69 648.94 Tm (async) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 521.44 648.94 Tm (fetch) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 636.64 Tm (JSON) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 99.48 636.64 Tm (submissions) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 152.90 636.64 Tm (with) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 172.25 636.64 Tm (Mongoose) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 218.06 636.64 Tm (schema-level) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 275.04 636.64 Tm (validation) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 316.78 636.64 Tm (\(regex) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 345.80 636.64 Tm (email) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 370.74 636.64 Tm (checks,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 404.84 636.64 Tm (8\22615) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 428.27 636.64 Tm (digit) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 448.14 636.64 Tm (phone) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 476.66 636.64 Tm (verification,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 526.01 636.64 Tm (and) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 624.34 Tm (input) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 94.38 624.34 Tm (trimming/length) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 159.47 624.34 Tm (limits\).) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 62.00 609.54 Tm (\225) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 72.00 609.54 Tm (Responsive) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 126.37 609.54 Tm (Healthcare) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 176.17 609.54 Tm (UX) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 191.89 609.54 Tm (&) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 201.51 609.54 Tm (SEO:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 226.88 609.54 Tm (Improved) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 268.03 609.54 Tm (my) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 283.24 609.54 Tm (ability) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 309.64 609.54 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 320.28 609.54 Tm (design) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 350.25 609.54 Tm (readable,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 391.42 609.54 Tm (reassuring) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 437.14 609.54 Tm (interfaces) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 479.82 609.54 Tm (for) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 493.51 609.54 Tm (diverse) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 526.01 609.54 Tm (age) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 72.00 597.24 Tm (groups) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 102.52 597.24 Tm (while) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 125.91 597.24 Tm (embedding) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 173.73 597.24 Tm (structured) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 216.96 597.24 Tm (meta) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 239.84 597.24 Tm (tags,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 262.22 597.24 Tm (OpenGraph) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 312.58 597.24 Tm (metadata,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 355.81 597.24 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 373.62 597.24 Tm (semantic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 412.77 597.24 Tm (HTML.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 11.80 Tf 1 0 0 1 54.00 569.29 Tm (Challenges and Solutions) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 54.00 556.14 Tm (1.) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 65.02 556.14 Tm (Managing) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 111.11 556.14 Tm (Large) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 139.41 556.14 Tm (Dental) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 170.77 556.14 Tm (Content) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 208.71 556.14 Tm (Without) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 246.14 556.14 Tm (Overwhelming) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 312.58 556.14 Tm (Users:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 344.45 556.14 Tm (Displaying) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 390.05 556.14 Tm (15) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 403.62 556.14 Tm (detailed) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 439.06 556.14 Tm (treatments) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 485.67 556.14 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 504.33 556.14 Tm (14) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 517.90 556.14 Tm (FAQs) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 543.74 Tm (cleanly) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 87.06 543.74 Tm (across) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 118.59 543.74 Tm (mobile) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 150.12 543.74 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 169.97 543.74 Tm (desktop) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 206.60 543.74 Tm (screens) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 243.21 543.74 Tm (risked) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 272.20 543.74 Tm (creating) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 309.33 543.74 Tm (overly) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 338.32 543.74 Tm (long) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 360.20 543.74 Tm (pages.) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 392.25 543.74 Tm (Solution:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 432.44 543.74 Tm (Categorized) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 486.35 543.74 Tm (treatments) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 534.16 543.74 Tm (in) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 531.34 Tm (Mongoose) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 102.41 531.34 Tm (into) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 122.83 531.34 Tm (five) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 142.75 531.34 Tm (filterable) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 183.01 531.34 Tm (groups,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 219.20 531.34 Tm (added) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 250.32 531.34 Tm (real-time) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 291.59 531.34 Tm (search) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 324.73 531.34 Tm (bars) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 348.20 531.34 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 369.15 531.34 Tm (empty-state) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 422.62 531.34 Tm (reset) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 448.64 531.34 Tm (controls,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 488.90 531.34 Tm (implemented) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 518.94 Tm (expandable) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 105.22 518.94 Tm (Read) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 130.99 518.94 Tm (More) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 155.73 518.94 Tm (panels) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 186.60 518.94 Tm (on) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 200.67 518.94 Tm (treatment) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 243.22 518.94 Tm (cards,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 272.04 518.94 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 291.20 518.94 Tm (added) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 320.54 518.94 Tm (an) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 334.62 518.94 Tm (Expand) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 369.55 518.94 Tm (All) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 383.62 518.94 Tm (/) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 390.06 518.94 Tm (Collapse) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 429.56 518.94 Tm (All) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 443.63 518.94 Tm (accordion) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 487.20 518.94 Tm (on) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 501.28 518.94 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 517.90 518.94 Tm (FAQs) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 506.54 Tm (page.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 54.00 490.54 Tm (2.) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 65.93 490.54 Tm (Synchronizing) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 133.26 490.54 Tm (Async) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 165.02 490.54 Tm (Form) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 192.19 490.54 Tm (Submissions) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 253.43 490.54 Tm (with) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 276.02 490.54 Tm (Validation:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 327.09 490.54 Tm (Both) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 350.21 490.54 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 367.22 490.54 Tm (Appointment) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 422.89 490.54 Tm (Modal) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 452.11 490.54 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 471.67 490.54 Tm (Contact) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 507.50 490.54 Tm (Us) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 522.98 490.54 Tm (form) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 478.14 Tm (needed) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 89.31 478.14 Tm (smooth) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 124.09 478.14 Tm (in-page) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 159.39 478.14 Tm (confirmation) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 214.00 478.14 Tm (without) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 247.77 478.14 Tm (losing) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 276.45 478.14 Tm (user-friendly) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 331.57 478.14 Tm (error) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 355.66 478.14 Tm (feedback) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 397.58 478.14 Tm (or) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 410.49 478.14 Tm (risking) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 441.70 478.14 Tm (invalid) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 472.42 478.14 Tm (database) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 514.84 478.14 Tm (writes.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_I 9.15 Tf 1 0 0 1 54.00 465.74 Tm (Solution:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 94.22 465.74 Tm (Mirrored) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 132.89 465.74 Tm (validation) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 176.17 465.74 Tm (rules) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 200.61 465.74 Tm (\(required) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 241.84 465.74 Tm (names,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 276.46 465.74 Tm (email) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 302.94 465.74 Tm (pattern,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 338.58 465.74 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 358.46 465.74 Tm (sanitized) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 399.18 465.74 Tm (8\22615) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 424.15 465.74 Tm (digit) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 445.54 465.74 Tm (phone) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 475.60 465.74 Tm (checks\)) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 511.74 465.74 Tm (in) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 523.47 465.74 Tm (both) Tj ET
+0.000 0.000 0.000 rg
+BT /F_I 9.15 Tf 1 0 0 1 54.00 453.34 Tm (script.js) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 91.51 453.34 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 113.27 453.34 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 132.48 453.34 Tm (Mongoose) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 181.71 453.34 Tm (schemas,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 227.36 453.34 Tm (added) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 259.30 453.34 Tm (disabled) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 299.88 453.34 Tm (submit) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 333.32 453.34 Tm (states) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 364.23 453.34 Tm (during) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 396.16 453.34 Tm (requests,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 440.29 453.34 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 462.05 453.34 Tm (displayed) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 507.21 453.34 Tm (dynamic) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 440.94 Tm (confirmation) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 106.38 440.94 Tm (panels) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 135.89 440.94 Tm (on) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 148.61 440.94 Tm (success.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 54.00 424.94 Tm (3.) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 64.18 424.94 Tm (Handling) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 105.87 424.94 Tm (Inconsistent) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 162.31 424.94 Tm (Image) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 191.31 424.94 Tm (Assets) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 223.87 424.94 Tm (&) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 233.02 424.94 Tm (Load) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 257.43 424.94 Tm (Failures:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 298.12 424.94 Tm (The) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 316.44 424.94 Tm (treatment) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 357.64 424.94 Tm (asset) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 382.06 424.94 Tm (library) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 409.52 424.94 Tm (contained) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 451.75 424.94 Tm (mixed) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 478.71 424.94 Tm (file) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 492.96 424.94 Tm (formats) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 526.01 424.94 Tm (and) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 412.54 Tm (filenames) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 96.14 412.54 Tm (with) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 115.39 412.54 Tm (spaces) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 147.35 412.54 Tm (\(such) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 172.70 412.54 Tm (as) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 185.35 412.54 Tm (root-canal-) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 232.06 412.54 Tm (treatment.png) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 291.49 412.54 Tm (and) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 309.74 412.54 Tm (wisdom-teeth) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 367.13 412.54 Tm (removal.png) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 417.48 412.54 Tm (\).) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 426.04 412.54 Tm (Solution:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 464.63 412.54 Tm (Created) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 500.16 412.54 Tm (an) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 513.31 412.54 Tm (explicit) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 400.14 Tm (title-to-filename) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 119.09 400.14 Tm (mapping) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 156.73 400.14 Tm (inside) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 183.18 400.14 Tm (treatments.ejs) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 243.19 400.14 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 261.00 400.14 Tm (added) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 288.98 400.14 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 296.61 400.14 Tm (global) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 323.58 400.14 Tm (JavaScript) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 368.84 400.14 Tm (image) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 396.30 400.14 Tm (error) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 418.16 400.14 Tm (handler) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 387.74 Tm (\() Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 57.05 387.74 Tm (setupImageFallbacks) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 143.51 387.74 Tm (\)) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 149.10 387.74 Tm (that) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 166.90 387.74 Tm (gracefully) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 208.60 387.74 Tm (renders) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 242.17 387.74 Tm (an) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 254.89 387.74 Tm (accessible) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 300.15 387.74 Tm (styled) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 326.60 387.74 Tm (placeholder) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 376.45 387.74 Tm (if) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 383.57 387.74 Tm (an) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 396.29 387.74 Tm (asset) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 420.70 387.74 Tm (fails) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 439.51 387.74 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 449.68 387.74 Tm (load.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 54.00 371.74 Tm (4.) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 64.63 371.74 Tm (Content) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 102.19 371.74 Tm (&) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 111.80 371.74 Tm (Architecture) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 168.70 371.74 Tm (Consistency:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 229.16 371.74 Tm (Clinic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 254.53 371.74 Tm (hours) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 280.42 371.74 Tm (varied) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 308.34 371.74 Tm (slightly) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 339.31 371.74 Tm (between) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 376.91 371.74 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 392.63 371.74 Tm (Home) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 420.04 371.74 Tm (amenities) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 462.20 371.74 Tm (\() Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 465.24 371.74 Tm (9) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 473.33 371.74 Tm (AM) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 490.06 371.74 Tm (\226) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 498.15 371.74 Tm (9) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 506.24 371.74 Tm (PM) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 519.97 371.74 Tm (\)) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 526.01 371.74 Tm (and) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 359.34 Tm (Contact) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 89.12 359.34 Tm (details) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 119.16 359.34 Tm (\() Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 122.21 359.34 Tm (9) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 130.89 359.34 Tm (AM) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 148.20 359.34 Tm (\226) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 156.88 359.34 Tm (7) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 165.56 359.34 Tm (PM) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 179.28 359.34 Tm (\),) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 188.46 359.34 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 207.32 359.34 Tm (route) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 231.76 359.34 Tm (handlers) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 270.45 359.34 Tm (grew) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 293.87 359.34 Tm (inline) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 318.82 359.34 Tm (inside) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 346.32 359.34 Tm (app.js) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 370.74 359.34 Tm (.) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 376.87 359.34 Tm (Solution:) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 416.07 359.34 Tm (Centralized) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 465.94 359.34 Tm (both) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 487.33 359.34 Tm (values) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 517.37 359.34 Tm (inside) Tj ET
+0.000 0.000 0.000 rg
+BT /F_I 9.15 Tf 1 0 0 1 54.00 346.94 Tm (clinicInfo) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 92.46 346.94 Tm (in) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 102.44 346.94 Tm (init/data.js) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 146.50 346.94 Tm (so) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 159.03 346.94 Tm (updates) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 194.45 346.94 Tm (propagate) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 238.52 346.94 Tm (globally) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 272.41 346.94 Tm (via) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 286.97 346.94 Tm (res.locals) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 325.61 346.94 Tm (,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 331.02 346.94 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 349.15 346.94 Tm (began) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 377.45 346.94 Tm (extracting) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 419.98 346.94 Tm (route) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 443.70 346.94 Tm (logic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 465.38 346.94 Tm (into) Tj ET
+BT /F_I 9.15 Tf 1 0 0 1 482.99 346.94 Tm (controllers/) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 530.60 346.94 Tm (for) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 334.54 Tm (easier) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 81.46 334.54 Tm (long-term) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 122.65 334.54 Tm (maintenance) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 177.59 334.54 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 195.40 334.54 Tm (consistent) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 239.14 334.54 Tm (JSON) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 266.08 334.54 Tm (API) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 283.37 334.54 Tm (responses.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 11.80 Tf 1 0 0 1 54.00 305.39 Tm (Conclusion) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 292.24 Tm (My) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 68.83 292.24 Tm (internship) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 111.13 292.24 Tm (at) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 121.39 292.24 Tm (ShadowFox) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 172.34 292.24 Tm (as) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 184.63 292.24 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 192.35 292.24 Tm (Full) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 209.72 292.24 Tm (Stack) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 235.24 292.24 Tm (Developer) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 279.57 292.24 Tm (was) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 298.47 292.24 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 306.19 292.24 Tm (highly) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 332.73 292.24 Tm (rewarding) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 375.54 292.24 Tm (experience) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 422.93 292.24 Tm (that) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 440.82 292.24 Tm (strengthened) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 496.87 292.24 Tm (both) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 517.30 292.24 Tm (my) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 532.13 292.24 Tm (UI) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 279.84 Tm (engineering) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 104.66 279.84 Tm (craft) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 125.29 279.84 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 143.39 279.84 Tm (backend) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 180.82 279.84 Tm (integration) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 226.39 279.84 Tm (skills.) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 251.59 279.84 Tm (Building) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 286.99 279.84 Tm (the) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 302.54 279.84 Tm (Sakthi) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 332.84 279.84 Tm (Dental) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 363.64 279.84 Tm (Clinic) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 391.39 279.84 Tm (web) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 411.01 279.84 Tm (application\227from) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 485.04 279.84 Tm (its) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 497.03 279.84 Tm (responsive) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 267.44 Tm (Bootstrap/EJS) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 118.71 267.44 Tm (interface) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 160.03 267.44 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 181.52 267.44 Tm (custom) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 217.23 267.44 Tm (lavender) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 258.56 267.44 Tm (design) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 291.74 267.44 Tm (system) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 326.94 267.44 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 340.80 267.44 Tm (its) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 356.17 267.44 Tm (interactive) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 404.10 267.44 Tm (Vanilla) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 437.79 267.44 Tm (JavaScript) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 486.73 267.44 Tm (features) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 526.01 267.44 Tm (and) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 255.04 Tm (Express/MongoDB) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 134.47 255.04 Tm (backend\227allowed) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 213.43 255.04 Tm (me) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 230.33 255.04 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 242.14 255.04 Tm (turn) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 262.10 255.04 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 271.37 255.04 Tm (detailed) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 307.61 255.04 Tm (client) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 333.16 255.04 Tm (brief) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 355.15 255.04 Tm (into) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 374.09 255.04 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 383.36 255.04 Tm (practical,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 424.16 255.04 Tm (database-backed) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 498.55 255.04 Tm (healthcare) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 242.64 Tm (platform) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 90.32 242.64 Tm (for) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 104.27 242.64 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 120.26 242.64 Tm (Hosur) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 147.94 242.64 Tm (community.) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 197.99 242.64 Tm (I) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 203.81 242.64 Tm (gained) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 234.56 242.64 Tm (stronger) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 271.39 242.64 Tm (confidence) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 318.92 242.64 Tm (in) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 329.32 242.64 Tm (structuring) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 375.30 242.64 Tm (maintainable) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 430.46 242.64 Tm (code,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 456.11 242.64 Tm (designing) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 498.56 242.64 Tm (accessible) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 230.24 Tm (user) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 74.34 230.24 Tm (flows,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 100.27 230.24 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 118.08 230.24 Tm (building) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 152.17 230.24 Tm (reliable) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 184.21 230.24 Tm (interactive) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 228.45 230.24 Tm (web) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 247.78 230.24 Tm (applications.) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 11.80 Tf 1 0 0 1 54.00 201.09 Tm (Acknowledgments) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 187.94 Tm (I) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 59.51 187.94 Tm (would) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 86.39 187.94 Tm (like) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 103.09 187.94 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 113.69 187.94 Tm (express) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 148.70 187.94 Tm (my) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 163.87 187.94 Tm (sincere) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 196.33 187.94 Tm (gratitude) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 234.91 187.94 Tm (to) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 245.51 187.94 Tm (ShadowFox) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 299.83 187.94 Tm (for) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 313.47 187.94 Tm (providing) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 353.58 187.94 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 369.27 187.94 Tm (opportunity) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 417.51 187.94 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 428.11 187.94 Tm (build) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 450.41 187.94 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 458.47 187.94 Tm (complete,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 501.11 187.94 Tm (real-world) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 175.54 Tm (client) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 79.28 175.54 Tm (project) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 110.67 175.54 Tm (during) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 140.02 175.54 Tm (this) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 158.18 175.54 Tm (internship.) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 204.32 175.54 Tm (I) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 210.79 175.54 Tm (am) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 227.42 175.54 Tm (deeply) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 258.30 175.54 Tm (thankful) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 294.27 175.54 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 305.83 175.54 Tm (my) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 321.94 175.54 Tm (mentor,) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 356.89 175.54 Tm (Mr.) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 374.53 175.54 Tm (Dharshan) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 416.74 175.54 Tm (,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 423.20 175.54 Tm (for) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 437.80 175.54 Tm (his) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 453.42 175.54 Tm (continuous) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 501.60 175.54 Tm (guidance,) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 163.14 Tm (constructive) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 106.34 163.14 Tm (feedback,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 149.53 163.14 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 168.32 163.14 Tm (encouragement) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 235.42 163.14 Tm (across) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 265.89 163.14 Tm (every) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 291.78 163.14 Tm (stage) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 317.68 163.14 Tm (of) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 328.83 163.14 Tm (development\227from) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 412.20 163.14 Tm (layout) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 440.13 163.14 Tm (planning) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 478.25 163.14 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 497.03 163.14 Tm (responsive) Tj ET
+0.000 0.000 0.000 rg
+BT /F_R 9.15 Tf 1 0 0 1 54.00 150.74 Tm (styling) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 83.13 150.74 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 93.95 150.74 Tm (database) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 134.80 150.74 Tm (integration) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 180.72 150.74 Tm (and) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 199.18 150.74 Tm (testing.) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 231.87 150.74 Tm (Finally,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 264.05 150.74 Tm (I) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 269.78 150.74 Tm (appreciate) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 315.71 150.74 Tm (the) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 331.62 150.74 Tm (opportunity) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 380.08 150.74 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 390.91 150.74 Tm (work) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 413.42 150.74 Tm (on) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 426.79 150.74 Tm (a) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 435.07 150.74 Tm (project) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 465.73 150.74 Tm (inspired) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 500.96 150.74 Tm (by) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 513.82 150.74 Tm (Sakthi) Tj ET
+0.000 0.000 0.000 rg
+BT /F_B 9.15 Tf 1 0 0 1 54.00 138.34 Tm (Dental) Tj ET
+BT /F_B 9.15 Tf 1 0 0 1 84.51 138.34 Tm (Clinic\222s) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 119.59 138.34 Tm (mission) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 153.15 138.34 Tm (of) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 163.32 138.34 Tm (delivering) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 205.03 138.34 Tm (compassionate,) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 271.66 138.34 Tm (accessible) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 316.92 138.34 Tm (dental) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 344.39 138.34 Tm (care) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 364.73 138.34 Tm (to) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 374.91 138.34 Tm (families) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 408.46 138.34 Tm (in) Tj ET
+BT /F_R 9.15 Tf 1 0 0 1 418.13 138.34 Tm (Hosur.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F_R 3 0 R /F_B 4 0 R /F_I 5 0 R /F_BI 6 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000128 00000 n 
+0000000225 00000 n 
+0000000327 00000 n 
+0000000432 00000 n 
+0000000541 00000 n 
+0000034039 00000 n 
+0000034206 00000 n 
+0000069111 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+69279
+%%EOF

@@ -27,6 +27,9 @@ Sakthi_Dental _Clinic/
 ├── app.js                          # Express 5 server, routes & middleware (port 8080)
 ├── controllers/
 │   └── contactController.js        # Modular contact inquiry handler
+├── docs/
+│   ├── Internship_Final_Report.pdf # ShadowFox internship final report
+│   └── Task_Presentation.pdf       # 12-slide project task presentation
 ├── init/
 │   ├── data.js                     # Seed data (clinic info, doctors, treatments, FAQs)
 │   └── index.js                    # MongoDB database seeder
@@ -80,6 +83,11 @@ node app.js
 ```
 
 Open `http://localhost:8080` in your browser.
+
+## Internship Documents
+
+- **[Internship Final Report (PDF)](https://github.com/rriitp/Sakthi_Dental_Clinic/blob/main/docs/Internship_Final_Report.pdf)** — Detailed 2-page report covering objectives, implementation, learning outcomes, challenges, and conclusion.
+- **[Task Presentation (PDF)](https://github.com/rriitp/Sakthi_Dental_Clinic/blob/main/docs/Task_Presentation.pdf)** — 12-slide presentation covering project architecture, tech stack, database schemas, interactive flows, UX/SEO, and clinic visuals.
 
 ## Author
 
