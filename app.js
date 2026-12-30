@@ -23,14 +23,14 @@ const {
     faqs: fallbackFaqs,
 } = require("./init/data");
 
-// MongoDB Connection (supports Vercel / MongoDB Atlas via MONGO_URL env var)
+// MongoDB Connection (supports Render / Vercel / MongoDB Atlas via MONGO_URL env var)
 const MONGO_URL = process.env.MONGO_URL || "mongodb://127.0.0.1:27017/sakthiDental";
 const HAS_CLOUD_DB = Boolean(process.env.MONGO_URL);
-const IS_VERCEL = Boolean(process.env.VERCEL);
+const IS_CLOUD = Boolean(process.env.VERCEL || process.env.RENDER || process.env.NODE_ENV === "production");
 
 let dbPromise = null;
 function connectDB() {
-    if (IS_VERCEL && !HAS_CLOUD_DB) {
+    if (IS_CLOUD && !HAS_CLOUD_DB) {
         return Promise.resolve(null);
     }
     if (mongoose.connection.readyState === 1) {
