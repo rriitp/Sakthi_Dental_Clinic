@@ -1,5 +1,7 @@
 # Sakthi Dental Clinic — Full-Stack Web Application
 
+**Live Demo:** [https://sakthidental-clinic.vercel.app](https://sakthidental-clinic.vercel.app)
+
 A modern, responsive healthcare website built for **Sakthi Dental Clinic** (Hosur, Tamil Nadu), specializing in dental care for women, children, families, and senior citizens. Developed as part of the **ShadowFox Full Stack Development Internship** (December 2026).
 
 ## Features
@@ -86,6 +88,7 @@ Open `http://localhost:8080` in your browser.
 
 ## Internship Documents
 
+- **[Live Website (Vercel)](https://sakthidental-clinic.vercel.app)** — Deployed production app.
 - **[Internship Final Report (PDF)](https://github.com/rriitp/Sakthi_Dental_Clinic/blob/main/docs/Internship_Final_Report.pdf)** — Detailed 2-page report covering objectives, implementation, learning outcomes, challenges, and conclusion.
 - **[Task Presentation (PDF)](https://github.com/rriitp/Sakthi_Dental_Clinic/blob/main/docs/Task_Presentation.pdf)** — 12-slide presentation covering project architecture, tech stack, database schemas, interactive flows, UX/SEO, and clinic visuals.
 
