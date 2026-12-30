@@ -20,19 +20,33 @@ const {
     facilities,
 } = require("./init/data");
 
-// MongoDB Connection
-const MONGO_URL = "mongodb://127.0.0.1:27017/sakthiDental";
+// MongoDB Connection (supports Vercel / MongoDB Atlas via MONGO_URL env var)
+const MONGO_URL = process.env.MONGO_URL || "mongodb://127.0.0.1:27017/sakthiDental";
 
-main()
-    .then(() => {
-        console.log("connected to DB");
-    })
-    .catch((err) => {
-        console.log(err);
+let dbPromise = null;
+function connectDB() {
+    if (mongoose.connection.readyState === 1) {
+        return Promise.resolve(mongoose.connection);
+    }
+    if (!dbPromise) {
+        dbPromise = mongoose
+            .connect(MONGO_URL)
+            .then((conn) => {
+                console.log("connected to DB");
+                return conn;
+            })
+            .catch((err) => {
+                dbPromise = null;
+                throw err;
+            });
+    }
+    return dbPromise;
+}
+
+if (require.main === module) {
+    connectDB().catch((err) => {
+        console.error("MongoDB connection error:", err);
     });
-
-async function main() {
-    await mongoose.connect(MONGO_URL);
 }
 
 // EJS Setup
@@ -51,6 +65,16 @@ app.use((req, res, next) => {
     next();
 });
 
+// Ensure MongoDB connection before DB-backed routes (serverless friendly)
+async function ensureDB(req, res, next) {
+    try {
+        await connectDB();
+        next();
+    } catch (err) {
+        next(err);
+    }
+}
+
 // app.get("/", (req, res) => {
 //     res.send("Hi, I am root");
 // });
@@ -68,7 +92,7 @@ app.get("/", (req, res) => {
 });
 
 // About Route
-app.get("/about", async (req, res) => {
+app.get("/about", ensureDB, async (req, res) => {
     const doctors = await Doctor.find({});
     
     res.render("pages/about", {
@@ -79,7 +103,7 @@ app.get("/about", async (req, res) => {
 });
 
 // Treatments Route
-app.get("/treatments", async (req, res) => {
+app.get("/treatments", ensureDB, async (req, res) => {
     const treatments = await Treatment.find({});
 
     const categories = Treatment.getCategories();
@@ -93,7 +117,7 @@ app.get("/treatments", async (req, res) => {
 });
 
 // FAQ Route
-app.get("/faq", async (req, res) => {
+app.get("/faq", ensureDB, async (req, res) => {
     const faqs = await Faq.find({});
 
     res.render("pages/faq", {
@@ -120,7 +144,7 @@ app.get("/privacy", (req, res) => {
 });
 
 // Appointment Create Route
-app.post("/appointments", async (req, res) => {
+app.post("/appointments", ensureDB, async (req, res) => {
     const newAppointment = new Appointment(req.body);
 
     await newAppointment.save();
@@ -129,7 +153,7 @@ app.post("/appointments", async (req, res) => {
 });
 
 // Contact Create Route
-app.post("/contact", async (req, res) => {
+app.post("/contact", ensureDB, async (req, res) => {
     const newContact = new Contact(req.body);
 
     await newContact.save();
@@ -137,7 +161,18 @@ app.post("/contact", async (req, res) => {
     res.redirect("/");
 });
 
-// Server
-app.listen(8080, () => {
-    console.log("server is listening to port 8080");
+// Basic Error Handler
+app.use((err, req, res, next) => {
+    console.error("Server error:", err);
+    res.status(500).send("Something went wrong. Please try again later.");
 });
+
+// Server (local execution only; Vercel imports the exported Express app)
+const PORT = process.env.PORT || 8080;
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`server is listening to port ${PORT}`);
+    });
+}
+
+module.exports = app;
